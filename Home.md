@@ -1,6 +1,8 @@
-This wiki attempts to provide context, requirements, and decision logs that us derive stories for our issue backlog.
+This wiki attempts to provide context, requirements, and decision logs that help us derive stories for our issue backlog.
 
-Super Xonotic Bros is a Super Mario themed collection of assets, and maps for Xonotic!  More specifically, ever map from the original NES cartridge has been recreated, including secrets, and "bugs".
+Super Xonotic Bros is a Super Mario themed collection of assets, and maps for Xonotic!  More specifically, every map from the original NES cartridge has been recreated, including secrets, and "bugs".
+
+![All Maps](https://github.com/z/xonotic-sxb.pk3dir/raw/master/resources/mapshots/labeled.png)
 
 ### Milestones:
 
