@@ -1,4 +1,4 @@
 Feature Requests are triaged here.
 
-| Feature | Requested By | Description | Accepted? | Wiki Page |
-|---------|--------------|-------------|-----------|-----------|
+| Feature | Date | Requested By | Description | Accepted? | Wiki Page / Issue |
+|---------|------|--------------|-------------|-----------|-------------------|
